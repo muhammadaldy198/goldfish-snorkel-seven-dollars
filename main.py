@@ -1,11 +1,15 @@
-"""Write the one-line sales pitch to /output/entry.txt."""
+"""Goldfish snorkel pitch, written straight to the entry file."""
 
 import os
 
-# One line, one absurd offer, priced to close.
+# The buyer needs it least; the offer still has to close.
+# Price first, fittings second, dignity last.
+# One line out, nothing else.
 MESSAGE = (
-    "For $7, this snorkel lets your goldfish breathe underwater at last "
-    "— adjustable strap, anti-fog mask, free fitting for one very patient fish."
+    "Only $7: a snorkel sized for your goldfish, "
+    "with an adjustable strap and anti-fog mask, "
+    "so it can finally breathe underwater "
+    "like it means it."
 )
 
 
